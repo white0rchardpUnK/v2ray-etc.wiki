@@ -2,8 +2,8 @@
 
 1. [AWS-EC2设置root登录](https://github.com/white0rchardpUnK/v2ray-etc/wiki/AWS-EC2%E8%AE%BE%E7%BD%AEroot%E7%99%BB%E5%BD%95)
 2. [Freenom获取免费域名](https://github.com/white0rchardpUnK/v2ray-etc/wiki/Freenom%E8%8E%B7%E5%8F%96%E5%85%8D%E8%B4%B9%E5%9F%9F%E5%90%8D)
-3. [FreeSSL申请免费SSL证书](https://github.com/white0rchardpUnK/v2ray-etc/wiki/FreeSSL%E7%94%B3%E8%AF%B7%E5%85%8D%E8%B4%B9SSL%E8%AF%81%E4%B9%A6)
 4. [CloudFlare设置域名](https://github.com/white0rchardpUnK/v2ray-etc/wiki/CloudFlare%E8%AE%BE%E7%BD%AE%E5%9F%9F%E5%90%8D)
+4. [FreeSSL申请免费SSL证书](https://github.com/white0rchardpUnK/v2ray-etc/wiki/FreeSSL%E7%94%B3%E8%AF%B7%E5%85%8D%E8%B4%B9SSL%E8%AF%81%E4%B9%A6)
 5. [安装宝塔面板并部署v2ray+ws+tls](https://github.com/white0rchardpUnK/v2ray-etc/wiki/%E5%AE%89%E8%A3%85%E5%AE%9D%E5%A1%94%E9%9D%A2%E6%9D%BF%E5%B9%B6%E9%83%A8%E7%BD%B2v2ray-ws-tls)
 6. [测试连接并开启CDN](https://github.com/white0rchardpUnK/v2ray-etc/wiki/%E6%B5%8B%E8%AF%95%E8%BF%9E%E6%8E%A5%E5%B9%B6%E5%BC%80%E5%90%AFCDN)
 
