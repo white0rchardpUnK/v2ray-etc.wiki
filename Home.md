@@ -1,6 +1,6 @@
 # 基于宝塔面板实现v2ray+ws+tls+cdn
 
-1. [AWS EC2 设置root登录](./AWS EC2 设置root登录.md)
+1. [AWS-EC2设置root登录.md](./AWS-EC2设置root登录.md)
 2. [Freenom获取免费域名](./Freenom获取免费域名.md)
 3. [FreeSSL申请免费SSL证书](./FreeSSL申请免费SSL证书.md)
 4. [CloudFlare设置域名](./CloudFlare设置域名.md)
