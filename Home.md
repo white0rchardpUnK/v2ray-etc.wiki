@@ -29,7 +29,7 @@
 
 # 参见
 
-[拯救被墙的IP，CDN + v2ray，安全的科学上网方法](https://blog.sprov.xyz/2019/03/11/cdn-v2ray-safe-proxy/)
+[拯救IP，CDN + v2ray](https://blog.sprov.xyz/2019/03/11/cdn-v2ray-safe-proxy/)
 
 [v2ray 配置 ws + tls 或 http2 + tls 教程](https://blog.sprov.xyz/2019/04/27/v2ray-wstls-or-http2tls-tutorial/)
 
