@@ -21,7 +21,21 @@
 
   默认部署完成是单账号，如果要设置多账号需要手动配置或使用v2-ui等插件
 
+# 其他一键脚本
+
+[233boy一键脚本]([https://github.com/233boy/v2ray/wiki/V2Ray%E4%B8%80%E9%94%AE%E5%AE%89%E8%A3%85%E8%84%9A%E6%9C%AC](https://github.com/233boy/v2ray/wiki/V2Ray一键安装脚本))（若自动配置则不支持自定义SSL证书）
+
+[wulabing一键脚本](https://github.com/wulabing/V2Ray_ws-tls_bash_onekey/blob/master/README.md)
+
 # 参见
 
-待添加
+[拯救被墙的IP，CDN + v2ray，安全的科学上网方法](https://blog.sprov.xyz/2019/03/11/cdn-v2ray-safe-proxy/)
+
+[v2ray 配置 ws + tls 或 http2 + tls 教程](https://blog.sprov.xyz/2019/04/27/v2ray-wstls-or-http2tls-tutorial/)
+
+[在 FreeSSL 上为你的域名申请免费 SSL 证书](https://blog.sprov.xyz/2019/04/25/apply-ssl-certificate-at-freessl/)
+
+[v2-ui，一个全新的多协议多用户 v2ray 面板](https://blog.sprov.xyz/2019/08/03/v2-ui/)
+
+[使用宝塔面板nginx搭建V2ray](https://www.morkeblog.top/?p=55)
 
