@@ -1,3 +1,7 @@
+# 基础教程
+
+[新·v2ray白话文配置指南](https://guide.v2fly.org/)
+
 # 基于宝塔面板实现v2ray+ws+tls+cdn
 
 1. [AWS-EC2设置root登录](https://github.com/white0rchardpUnK/v2ray-etc/wiki/AWS-EC2%E8%AE%BE%E7%BD%AEroot%E7%99%BB%E5%BD%95)
